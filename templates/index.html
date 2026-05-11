@@ -3,21 +3,36 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>Juego - Examen 3</title>
+  <title>Neon Dodge — Examen 3</title>
 
   <link rel="stylesheet" href="/static/css/style.css">
 </head>
 
 <body>
+  <div class="container">
 
-<h1 style="text-align:center;">🎮 Juego Examen 3</h1>
+    <div class="hud">
+      <div class="hud-left">
+        <div class="title">🎮 Neon Dodge</div>
+        <div id="msg" class="msg">¡A jugar! ← → / A D · P pausa · R reinicia</div>
+      </div>
+      <div class="hud-right">
+        <div class="pill">Score: <span id="score">0</span></div>
+        <div class="pill">Best: <span id="best">0</span></div>
+      </div>
+    </div>
 
-<canvas id="game" width="600" height="400"></canvas>
+    <div class="canvas-wrap">
+      <canvas id="game"></canvas>
+    </div>
 
-<p style="text-align:center;">Usa ← → para moverte</p>
+    <div class="footer">
+      <span>Endpoints:</span>
+      <code>/</code> · <code>/health</code>
+    </div>
 
-<script src="/static/js/game.js"></script>
+  </div>
 
+  <script src="/static/js/game.js"></script>
 </body>
 </html>
-

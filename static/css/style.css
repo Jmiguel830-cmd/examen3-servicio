@@ -1,11 +1,100 @@
-body {
-  background: black;
-  color: white;
-  font-family: Arial;
+:root{
+  --bg:#070a12;
+  --panel:rgba(255,255,255,.06);
+  --border:rgba(255,255,255,.14);
+  --txt:#e9efff;
+  --muted:rgba(233,239,255,.7);
 }
 
-canvas {
-  display: block;
-  margin: auto;
-  border: 2px solid white;
+*{ box-sizing:border-box; }
+
+body{
+  margin:0;
+  min-height:100vh;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  background: radial-gradient(900px 500px at 10% 10%, rgba(124,92,255,.22), transparent 55%),
+              radial-gradient(900px 500px at 90% 20%, rgba(34,197,94,.14), transparent 60%),
+              var(--bg);
+  color:var(--txt);
+  display:flex;
+  align-items:center;
+  justify-content:center;
 }
+
+.container{
+  width:min(980px, 94vw);
+  padding:16px;
+}
+
+.hud{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:12px;
+  padding:12px 14px;
+  border:1px solid var(--border);
+  background:rgba(0,0,0,.28);
+  border-radius:14px;
+  margin-bottom:12px;
+  backdrop-filter: blur(10px);
+}
+
+.title{
+  font-weight:800;
+  letter-spacing:.3px;
+  font-size:16px;
+}
+
+.msg{
+  margin-top:4px;
+  color:var(--muted);
+  font-size:13px;
+}
+
+.hud-right{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  justify-content:flex-end;
+}
+
+.pill{
+  border:1px solid var(--border);
+  background:rgba(255,255,255,.06);
+  border-radius:999px;
+  padding:8px 10px;
+  font-size:13px;
+}
+
+.canvas-wrap{
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:16px;
+  overflow:hidden;
+  background:rgba(0,0,0,.35);
+  box-shadow: 0 20px 70px rgba(0,0,0,.45);
+}
+
+/* El canvas toma tamaño por CSS; el JS lo ajusta a retina internamente */
+#game{
+  display:block;
+  width:100%;
+  height: 52vh;
+  min-height: 360px;
+}
+
+.footer{
+  margin-top:10px;
+  color:var(--muted);
+  font-size:13px;
+  display:flex;
+  gap:10px;
+  align-items:center;
+}
+
+code{
+  padding:2px 8px;
+  border:1px solid var(--border);
+  border-radius:999px;
+  background:rgba(255,255,255,.06);
+}
+
