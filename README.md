@@ -1,24 +1,34 @@
-# Servicio Telematico - Examen 3
+# 🎮 Servicio Telemático - Examen 3
 
-## Descripcion
-Este proyecto implementa un servicio web usando Flask, desplegado en un contenedor Docker.
+## 📌 Descripción
+Este proyecto implementa un servicio web desarrollado en **Flask**, desplegado mediante **Docker**, que ofrece una aplicación interactiva tipo **juego (HTML5 Canvas + JavaScript)** accesible desde el navegador.
 
-## Tecnologias
+El objetivo es demostrar el diseño e implementación de un servicio telemático usando contenedores, con despliegue automatizado y control de versiones.
+
+---
+
+## 🚀 Tecnologías utilizadas
+
 - Python 3.10
-- Flask
-- Docker
+- Flask (Backend)
+- HTML5 + CSS + JavaScript (Frontend)
+- Docker (Contenerización)
+- GitHub (Control de versiones)
 
-## Requisitos
-- Docker instalado
+---
 
-## Construccion de la imagen
-docker build -t examen3-app .
+## 🖥️ Estructura del proyecto
 
-## Ejecucion del contenedor
-docker run -p 8080:80 examen3-app
+## 🧠 Arq
 
-## Acceso al servicio
-http://localhost:8080
+El sistema sigue una arquitectura cliente-servidor:
 
-## Autor
-Jose Miguel Cruz Taborda
+Usuario (Navegador)
+        ↓
+Frontend (HTML/CSS/JS - juego Canvas)
+        ↓
+Backend (Flask)
+        ↓
+Docker Container
+        ↓
+Servidor (Local / AWS EC2)
