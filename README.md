@@ -1,34 +1,28 @@
-# 🎮 Servicio Telemático - Examen 3
+# Servicio Telemático - Examen 3
 
 ## 📌 Descripción
-Este proyecto implementa un servicio web desarrollado en **Flask**, desplegado mediante **Docker**, que ofrece una aplicación interactiva tipo **juego (HTML5 Canvas + JavaScript)** accesible desde el navegador.
+Este proyecto implementa un servicio web interactivo desarrollado con Flask, desplegado en un contenedor Docker.
 
-El objetivo es demostrar el diseño e implementación de un servicio telemático usando contenedores, con despliegue automatizado y control de versiones.
-
----
-
-## 🚀 Tecnologías utilizadas
-
-- Python 3.10
-- Flask (Backend)
-- HTML5 + CSS + JavaScript (Frontend)
-- Docker (Contenerización)
-- GitHub (Control de versiones)
+La aplicación consiste en un juego web tipo arcade llamado **Neon Dodge**, accesible desde el navegador, donde el usuario debe esquivar obstáculos y acumular puntaje.
 
 ---
 
-## 🖥️ Estructura del proyecto
+## 🚀 Tecnologías
+- Python 3.10  
+- Flask  
+- Docker  
+- HTML, CSS, JavaScript (Canvas)
 
-## 🧠 Arq
+---
 
-El sistema sigue una arquitectura cliente-servidor:
+## ✅ Requisitos
+- Docker instalado en el sistema
 
-Usuario (Navegador)
-        ↓
-Frontend (HTML/CSS/JS - juego Canvas)
-        ↓
-Backend (Flask)
-        ↓
-Docker Container
-        ↓
-Servidor (Local / AWS EC2)
+---
+
+## 🛠️ Construcción de la imagen
+
+Ejecutar el siguiente comando:
+
+```bash
+docker build -t examen3-app .
