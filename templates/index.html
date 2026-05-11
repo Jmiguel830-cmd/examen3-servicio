@@ -4,7 +4,6 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <title>Neon Dodge — Examen 3</title>
-
   <link rel="stylesheet" href="/static/css/style.css">
 </head>
 
@@ -16,14 +15,17 @@
         <div class="title">🎮 Neon Dodge</div>
         <div id="msg" class="msg">¡A jugar! ← → / A D · P pausa · R reinicia</div>
       </div>
+
       <div class="hud-right">
         <div class="pill">Score: <span id="score">0</span></div>
         <div class="pill">Best: <span id="best">0</span></div>
+        <div class="pill power">Power: <span id="power">—</span></div>
       </div>
     </div>
 
     <div class="canvas-wrap">
       <canvas id="game"></canvas>
+      <div id="toast" class="toast" aria-hidden="true"></div>
     </div>
 
     <div class="footer">
